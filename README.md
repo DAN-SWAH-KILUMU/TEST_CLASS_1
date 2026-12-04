@@ -1,1 +1,1 @@
-# Second_repository_2026
+AUTHOR
